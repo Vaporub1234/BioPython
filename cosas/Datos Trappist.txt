@@ -1,0 +1,15 @@
+Nombre : Trappist-1
+Tipo: Enana Roja Espectral M8V
+Tamaño : 84,180 km
+Temperatura : 2,550 K
+Luminosidad : 0.000522 L☉ (Luz Solar)
+Longitud de Onda Banda V : 18.798
+Banda R : 16.466 
+Banda L : 14.024.
+Masa Solar : 0,08 ± 0,009 M☉
+Radio : 0,114 ± 0,006 km
+Gravedad Superficial : 5,227 (log g)
+Metalicidad:	0,04 ± 0,08
+Periodo de rotación:	3,3 días
+Periodo de oscilación:	(T)
+	
